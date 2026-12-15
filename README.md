@@ -2,6 +2,8 @@
 
 A CSS-only navigation tooltip component built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/CSS-Tooltip-UI/](https://tinapaaay.github.io/CSS-Tooltip-UI/)
+
 This project displays tooltips above navigation links when users hover over them or navigate to them using the keyboard. No JavaScript is used.
 
 ## Features
